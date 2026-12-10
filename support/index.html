@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support & FAQ · EbenByte</title>
+  <meta name="description" content="Help with SpendMap: deleting your data, SMS permission, notifications and reporting a wrong payment.">
+  <meta name="theme-color" content="#F5F3EF">
+  <link rel="icon" href="/assets/img/spendmap-icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ebenbyte.pages.dev/support/">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">EbenByte</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#apps">Apps</a>
+      <a href="/spendmap/">SpendMap</a>
+      <a href="/spendmap/privacy/">Privacy</a>
+      <a href="/support/" aria-current="page">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding-bottom:24px">
+    <div class="wrap">
+      <span class="eyebrow">Support</span>
+      <h1>How can we help?</h1>
+      <p class="lead">Questions, a payment SpendMap read wrongly, or an idea: write to us.</p>
+      <div class="card" style="max-width:640px;margin-top:32px">
+        <h2 style="font-size:19px;margin-bottom:6px">Email</h2>
+        <p style="margin:0"><a href="mailto:ebenbyte@gmail.com" style="font-size:18px;font-weight:600">ebenbyte@gmail.com</a></p>
+        <p class="muted" style="margin:6px 0 0;font-size:14px">Developer: Preatham Kare (EbenByte). We usually reply within a few days.</p>
+        <p class="muted" style="margin:10px 0 0;font-size:14px">Please never send OTPs, PINs, passwords, full account numbers, or screenshots showing your balance or other people's names. To report a wrong payment, describe it instead: "₹450 at a medical shop shows as Food".</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-title" style="padding-top:40px">
+    <div class="wrap">
+      <h2 class="section-title" id="faq-title">SpendMap: frequently asked questions</h2>
+      <div class="faq" style="margin-top:24px">
+        <details>
+          <summary>Why does SpendMap need permission to read SMS?</summary>
+          <p>Banks and UPI apps confirm almost every payment by SMS. Reading those messages is how SpendMap builds your spending history without asking for your bank login. Android grants SMS access for the whole inbox; SpendMap checks each message on your phone, keeps only payment messages and skips everything else, including OTPs.</p>
+        </details>
+        <details>
+          <summary>Does SpendMap upload my messages or payments?</summary>
+          <p>No. The app has no internet permission, so it can't send data anywhere. There is no SpendMap server and no account. Your payments are stored only inside the app on your phone.</p>
+        </details>
+        <details>
+          <summary>How do I delete all my data?</summary>
+          <p>On your phone: Settings → Apps → SpendMap → Storage → Clear storage, or uninstall the app. In SpendMap, Settings → Privacy & legal → Delete all SpendMap data takes you there. This can't be undone.</p>
+        </details>
+        <details>
+          <summary>Will my data move to a new phone?</summary>
+          <p>No. SpendMap's data is excluded from Android backups and phone-to-phone transfers on purpose. On a new phone, SpendMap rebuilds your payments from the bank SMS on that phone; names and categories you set by hand aren't carried over.</p>
+        </details>
+        <details>
+          <summary>A payment is missing or shows the wrong amount. What should I do?</summary>
+          <p>Tell us your bank, roughly how the message is worded (without personal details), and what SpendMap showed. You can add a missed payment by hand meanwhile. Some banks don't send an SMS for every payment.</p>
+        </details>
+        <details>
+          <summary>Can I change a merchant's name or category?</summary>
+          <p>Yes. Open the payment, then rename it or pick a category. SpendMap remembers your choice for every payment to that place.</p>
+        </details>
+        <details>
+          <summary>Why isn't a transfer between my own accounts counted as spending?</summary>
+          <p>Moving money from one of your accounts to another isn't spending, so SpendMap leaves it out of your totals. Refunds aren't counted as income either.</p>
+        </details>
+        <details>
+          <summary>How do notifications work?</summary>
+          <p>If you turn them on, SpendMap sends a short spending insight around 7 pm on the days you choose (Tuesday and Friday are suggested). Choose no days and you get none. On the lock screen they only say "New spending insight".</p>
+        </details>
+        <details>
+          <summary>Is SpendMap on Google Play?</summary>
+          <p>Not yet. SpendMap is in development and a Google Play release is planned. This page will link to it when it's available.</p>
+        </details>
+        <details>
+          <summary>Does it work with iPhone, or outside India?</summary>
+          <p>SpendMap is an Android app (Android 10 or newer) designed for Indian bank and UPI messages. iPhones don't let apps read SMS.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> EbenByte · Independent developer brand of Preatham Kare · <a href="mailto:ebenbyte@gmail.com">ebenbyte@gmail.com</a></span>
+    <nav aria-label="Footer">
+      <a href="/spendmap/">SpendMap</a>
+      <a href="/spendmap/privacy/">Privacy Policy</a>
+      <a href="/spendmap/terms/">Terms</a>
+      <a href="/support/">Support</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
