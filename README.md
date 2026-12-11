@@ -19,6 +19,20 @@ Plain HTML, CSS and a little JavaScript. No build step, no cookies, no analytics
 (and the same for the Terms). Keep `--draft` (yellow banner + noindex) until the legal review is finished, every
 [BRACKETED] item is resolved and the dates are set. Then run without `--draft` and add both pages to `sitemap.xml`.
 
+## Publishing the final legal pages (after the founder approves the text)
+`zsh tools/publish_legal.sh "DD Month YYYY"` (the day it goes live). It fills the effective date in the SpendMap legal
+files, builds both pages without the draft banner, and adds them to the sitemap. Rebuild the app afterwards (it shows
+the same files).
+
+## Deploy (first time)
+Same free setup as the portfolio: a GitHub repository holding only this website, connected to Cloudflare Pages.
+1. GitHub → New repository `ebenbyte-website` (public is fine: it contains only this website, no app code or data).
+2. Here: `git remote add origin https://github.com/<you>/ebenbyte-website.git` then `git push -u origin main`.
+3. Cloudflare → Workers & Pages → Create → **Pages** ("Continue to Pages") → Import an existing Git repository →
+   `ebenbyte-website` → project name **ebenbyte** → framework None, build command empty, output `/` → Save and Deploy.
+4. Check https://ebenbyte.pages.dev/spendmap/privacy/ loads over HTTPS without a "draft" banner.
+5. Play Console → App content → Privacy policy: `https://ebenbyte.pages.dev/spendmap/privacy/`.
+
 ## Update the site
 1. Edit the file.  2. Preview: `python3 -m http.server 8102 --bind 127.0.0.1` here, open http://localhost:8102
 3. `git add -A && git commit -m "Describe the change" && git push` → Cloudflare Pages redeploys.
