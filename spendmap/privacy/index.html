@@ -33,7 +33,7 @@
     
     <article>
 <h1>SpendMap Privacy Policy</h1>
-<p>Effective date: 11 December 2026. Last updated: 11 December 2026.</p>
+<p>Effective date: 11 December 2026. Last updated: 16 December 2026.</p>
 <h2>Who we are</h2>
 <p>SpendMap: UPI Expense Tracker ("SpendMap", "the app") is an Android app developed by KARE PREATHAM CHOWDARY, an individual developer publishing under the developer name EbenByte ("we", "us"). EbenByte is a developer name, not a registered company.</p>
 <p>Contact: ebenbyte@gmail.com</p>
@@ -42,10 +42,11 @@
 <h2>The short version</h2>
 <ul>
 <li>SpendMap reads the SMS messages on your phone to find messages from banks and payment services, and turns them into a list of your payments.</li>
-<li>The payments it finds, and anything you add or change, are stored only inside SpendMap on your phone.</li>
-<li>The SpendMap app has no internet access. We do not receive your messages, payments or any other information from the app, and we do not sell, share or upload them.</li>
-<li>When you share a receipt screenshot, Google's on-device text recognition (ML Kit, part of Google Play services) reads it on your phone. Google says the image and the text are not sent to Google, but ML Kit may send Google technical usage and performance information (see "What leaves your phone").</li>
-<li>You can delete everything at any time by clearing SpendMap's storage or uninstalling the app.</li>
+<li>The payments it finds, and anything you add or change, are processed and stored inside SpendMap on your phone.</li>
+<li>The SpendMap app itself has no internet access, and we (EbenByte) never receive your messages, payments or backups. We do not sell them or share them with anyone.</li>
+<li>Three things can involve another company, each described below: Google's ML Kit may send Google technical diagnostics when you share a receipt screenshot; if you turn on backup and choose a cloud folder, that storage provider's app uploads your encrypted backup file; and Google Play provides us anonymous app statistics.</li>
+<li>Backup is optional. Backup files are encrypted with a password only you know. They never contain the text of your SMS messages; they can contain the text of receipts you chose to share.</li>
+<li>You can delete SpendMap's data on your phone at any time by clearing its storage or uninstalling the app. This does not delete your SMS messages or any backup files you saved elsewhere.</li>
 </ul>
 <h2>Information the app accesses and why</h2>
 <h3>SMS messages (permission: READ_SMS)</h3>
@@ -62,50 +63,64 @@
 <ul>
 <li>Screenshots are read on your phone using Google's on-device text recognition (ML Kit), which is provided through Google Play services. The screenshot itself is not saved by SpendMap; only the text read from it is used.</li>
 <li>If the receipt reliably matches a payment already in SpendMap (the same UPI transaction ID on exactly one payment, in the same direction, with a matching amount), SpendMap attaches the receipt text to that payment automatically, without creating another payment, and tells you what it did. Your own names and categories are kept.</li>
-<li>In every other case (no reference number, no date, several possible payments, or details that don't agree), SpendMap shows you what it found and saves nothing until you choose to add it, link it to a payment, or cancel.</li>
+<li>In every other case (no reference number, no date, several possible payments, or details that don't agree), SpendMap shows you what it found, lets you check the amount and name, and saves nothing until you choose to add it, link it to a payment, or cancel. If a receipt has no date, SpendMap says so and uses the time you shared it.</li>
 <li>Saved receipt text stays with that payment on your phone.</li>
 </ul>
 <h3>Moving to the Google Play version of SpendMap on the same phone</h3>
 <p>If an earlier, separately installed version of SpendMap is on your phone, you can move what you added or changed there (for example categories, renamed merchants, cash entries, receipts and settings) into the new app. The earlier app hands one file directly to the new app on the same phone, after both apps check each other's identity. The file is never uploaded, never sent to us and never placed in shared storage, and the earlier app deletes it after the hand-over. Nothing is imported until you review a summary and confirm.</p>
 <h3>Information you enter</h3>
-<p>Your first name (to greet you), payments you add yourself (including cash), names and categories you give to merchants, and your settings (theme, notification days and types, and similar preferences). These are stored only on your phone.</p>
+<p>Your first name (to greet you), payments you add yourself (including cash), names and categories you give to merchants, an optional monthly budget, and your settings (theme, notifications and similar preferences). These are stored on your phone, and in your encrypted backup if you turn backup on.</p>
 <h3>Notifications (permission: POST_NOTIFICATIONS)</h3>
 <p>Android asks you whether SpendMap may send notifications; you can refuse or change this at any time in Android settings. Inside SpendMap (Settings → Notifications) you control each kind separately:</p>
 <ul>
-<li><strong>Spending insights</strong> on the days you choose, around 7 pm (at most one a day). They are calculated on your phone from your stored payments and can mention amounts, categories or merchant names. They are marked private, so on a lock screen that hides private content Android shows only "SpendMap · New spending insight"; whether the full text appears on your lock screen depends on your Android lock-screen notification settings.</li>
+<li><strong>Money insights</strong>, usually one or two a week in the evening. They are calculated on your phone from your stored payments and can mention amounts, categories or merchant names. They are marked private, so on a lock screen that hides private content Android shows only "SpendMap · New spending insight"; whether the full text appears on your lock screen depends on your Android lock-screen notification settings.</li>
+<li><strong>Budget alerts</strong>, if you set a monthly budget: one when you reach 80% and one at 100%, at most once each a month.</li>
 <li><strong>Feature tips</strong>, such as "Missing a payment?", which explains how to add a payment by sharing its receipt: at most once a week until you tap "Understood", then at most about once a month, never on an insight day. They contain no personal or financial information. Your "Understood" choice is saved on your phone. You can switch tips off.</li>
-<li><strong>Send test notification</strong>, which shows a sample notification when you tap it. It reads no payments and changes nothing.</li>
+<li><strong>Backup problems</strong>: if an automatic backup can't be saved (for example the folder is no longer available), SpendMap tells you in the app.</li>
 </ul>
 <h3>Information generated on your phone</h3>
 <p>Spending totals, categories, charts and insights are calculated on your phone and are not sent anywhere.</p>
 <h2>What leaves your phone</h2>
 <ul>
-<li><strong>The SpendMap app itself has no internet permission</strong>, so the app cannot send your information over the internet. We do not run servers that receive data from the app, and the app contains no advertising code.</li>
+<li><strong>The SpendMap app itself has no internet permission</strong>, so the app cannot send your information over the internet itself. We do not run servers that receive data from the app, and the app contains no advertising code.</li>
+<li><strong>Backups you choose to make</strong> (see "Backups you choose to make" below). SpendMap writes the encrypted file only to the folder you pick through Android's file picker. If that folder belongs to a cloud storage app (for example Google Drive), that app uploads the file under its own terms; SpendMap does not upload it and we never receive it.</li>
 <li><strong>Google ML Kit (receipt text recognition).</strong> When you share a receipt screenshot, it is read by Google's ML Kit text recognition, delivered through Google Play services. Google states that the image and the recognised text are processed fully on the device and are not sent to Google servers. Google also states that ML Kit sends Google metrics about its performance and use, which may include device information (such as manufacturer, model and Android version), app information (such as the app's package name and version), a device or installation identifier, performance and configuration details (such as processing time and image size), and error codes, used by Google for diagnostics and usage analytics and sent encrypted. This information does not include your SMS, payments or receipt content. Google Play services also downloads the text-recognition model itself to your phone (after SpendMap is installed from Google Play, or the first time a screenshot is read). Because Google Play services runs separately from SpendMap, this can happen even though SpendMap itself has no internet permission. Google handles this information under its own terms and privacy policy (<a href="https://developers.google.com/ml-kit/terms," rel="noopener">https://developers.google.com/ml-kit/terms,</a> <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>). If you prefer, don't share screenshots: you can share receipt text or add payments by hand.</li>
 <li><strong>Google Play.</strong> When you install SpendMap from Google Play, Google may provide us with aggregated, anonymous statistics such as installs, device types and crash and stability reports (Android vitals), collected by Google under its own policies. These do not include your SMS, payments or receipts.</li>
 <li><strong>Emails you send us.</strong> Our only support channel is email to ebenbyte@gmail.com. If you write to us, we receive what you choose to send: your email address, your message and anything you attach. We use it only to reply to you and to fix problems you report. Your emails are kept in our email account (a Google Gmail account) as long as needed for that and for our records of the conversation. You can ask us to delete them and we will delete them from our mailbox, unless the law requires us to keep them; Google may keep deleted email for a short time under its own policies. Please never send OTPs, PINs, full account numbers or screenshots containing private financial details.</li>
 </ul>
+<h2>Backups you choose to make (optional)</h2>
+<p>Backup is off until you set it up in Settings → Backup &amp; restore. Turning it on is a separate choice from accepting this policy and the Terms.</p>
+<ul>
+<li><strong>What a backup contains.</strong> Your payments and the details SpendMap read from them (amount, date and time, direction, payee, reference numbers, how you paid, and how each payment is counted: for example a transfer between your own accounts, a refund, a card-bill payment or an AutoPay setup), the names and categories you set, cash and manual entries, the text of receipts you shared (never the screenshot image), your monthly budget and your settings. <strong>A backup never contains the text of any SMS message.</strong> Receipt text is different: it is whatever you chose to share into SpendMap, so a backup contains it as shared, including anything else that appeared on the receipt.</li>
+<li><strong>Encryption.</strong> Each backup file is encrypted (AES-256) with a key that is itself protected by the backup password you choose. SpendMap never stores your password. So that automatic backups can run without asking you, SpendMap keeps the encryption key on your phone, protected by the Android Keystore; it never leaves the phone. <strong>To restore a backup, on this phone or another, you need the backup password. EbenByte cannot recover a forgotten password, and a backup cannot be opened without it.</strong> Changing the password creates a new key and a new backup; older files still need the password they were made with.</li>
+<li><strong>Where it goes.</strong> To the folder you choose: on the phone, on an SD card, or in a cloud folder such as Google Drive through that provider's app. Only a location that stays available if your phone is lost or damaged (for example a cloud folder) protects you against losing the phone. A folder on the phone, or an SD card lost with the phone, does not.</li>
+<li><strong>When.</strong> Once when you set it up, then automatically on the schedule you choose (daily, weekly or monthly), and whenever you tap Back up now. SpendMap checks each new file by reading it back before relying on it. It keeps the newest three backups it made in that folder and deletes its own older ones; it never touches other files. If the folder's app refuses to delete an old file, SpendMap keeps it and tells you.</li>
+<li><strong>Turning automatic backup off</strong> stops scheduled backups. Your existing backup files, the protected encryption key and your folder choice are kept on the phone, and you can still tap Back up now. <strong>Removing backup from this phone</strong> also deletes the protected key and the backup settings from this phone. In both cases backup files already saved stay where they are until you delete them, and can still be restored with their password.</li>
+<li><strong>Restoring.</strong> You choose a backup file and enter its password. SpendMap shows what it will add before anything changes, adds what is missing and does not overwrite what is already on the phone. It recognises payments already present (by their record or a matching reference number) to avoid duplicates. If a restore is interrupted or fails, SpendMap returns your data to how it was before the restore the next time it starts. A restored payment whose original message isn't on the phone is marked "Original message unavailable"; its financial details are kept. If that message is later found on the phone, SpendMap reconnects it to the payment.</li>
+<li>Like any software, backups can fail, for example if a file is deleted, a storage provider has a problem or a password is lost. Keep your password safe and check that your backups are being saved.</li>
+</ul>
 <h2>Storage and security</h2>
 <ul>
 <li>Your information is stored in SpendMap's private app storage on your phone, which Android keeps separate from other apps.</li>
-<li>SpendMap does not add its own encryption to this storage. Android encrypts app storage on phones that use device encryption (standard on modern Android phones). Keep your phone protected with a screen lock.</li>
-<li>SpendMap's data is <strong>excluded from Android backups and from phone-to-phone transfers</strong>, so it does not leave the phone that way. If you move to a new phone, SpendMap rebuilds your payments from the bank SMS on that phone; names and categories you set by hand are not carried over.</li>
+<li>SpendMap does not add its own encryption to this local storage. Android encrypts app storage on phones that use device encryption (standard on modern Android phones). Keep your phone protected with a screen lock. Backup files are encrypted by SpendMap as described above.</li>
+<li>SpendMap's data is <strong>excluded from Android's own backups and phone-to-phone transfers</strong>. To keep your history when you change phones or reinstall, use SpendMap's optional backup. Without it, SpendMap rebuilds payments from the bank SMS still on the phone, but names, categories and entries you made by hand are not carried over.</li>
 <li>No method of storage is completely secure, and we cannot guarantee the security of a phone that is lost, unlocked or compromised.</li>
 </ul>
 <h2>How long information is kept, and deletion</h2>
 <ul>
 <li>Information stays on your phone until you delete it.</li>
 <li><strong>Deleting one payment</strong> in SpendMap hides it for good: it is not imported again from the same SMS while SpendMap's data remains.</li>
-<li><strong>To delete everything:</strong> Android Settings → Apps → SpendMap → Storage → Clear storage, or uninstall SpendMap. Settings → Privacy &amp; legal in the app links to this. This deletes everything SpendMap stored (payments, saved message and receipt text, your names, categories, cash entries and settings) and cannot be undone.</li>
+<li><strong>To delete everything on your phone:</strong> Android Settings → Apps → SpendMap → Storage → Clear storage, or uninstall SpendMap. Settings → Privacy &amp; data in the app links to this. This deletes everything SpendMap stored on the phone (payments, saved message and receipt text, your names, categories, cash entries and settings) and cannot be undone.</li>
+<li><strong>Backup files are separate.</strong> Uninstalling SpendMap or clearing its storage does not delete backup files saved in a folder or with a storage provider, or copies a provider keeps (for example in its trash or version history). Delete them there if you no longer want them.</li>
 <li><strong>Your SMS messages are not deleted.</strong> SpendMap never deletes or changes messages in your SMS app. If you later reinstall SpendMap (or keep using it after clearing its storage) and allow SMS access again, it will rebuild your payments from the bank messages still on your phone, including payments you had deleted in SpendMap; names, categories and entries you made by hand are not recovered.</li>
 <li>Clearing SpendMap's data does not delete emails you sent us; ask us by email if you want them deleted.</li>
 <li>To stop SpendMap reading SMS: remove the SMS permission in Android settings.</li>
-<li>Because we never receive your app data, we cannot view, export or delete it for you; it is entirely under your control on your phone.</li>
+<li>Because we never receive your app data or your backups, we cannot view, export, restore or delete them for you; they are under your control on your phone and in the folder you chose.</li>
 </ul>
 <h2>Children</h2>
 <p>SpendMap is intended for adults managing their own money. It is not directed at children under 18.</p>
 <h2>Your rights</h2>
-<p>Depending on where you live, privacy laws (such as India's Digital Personal Data Protection Act, 2023) may give you rights over your personal data. Because the app keeps your data only on your phone and we do not receive it, you can exercise control directly in the app and in Android settings: see, correct or delete your payments in SpendMap, remove the SMS permission, or delete everything by clearing SpendMap's storage or uninstalling it.</p>
+<p>Depending on where you live, privacy laws (such as India's Digital Personal Data Protection Act, 2023) may give you rights over your personal data. Because we do not receive your data, you can exercise control directly in the app and in Android settings: see, correct or delete your payments in SpendMap, remove the SMS permission, turn backup off or delete backup files, or delete SpendMap's data by clearing its storage or uninstalling it.</p>
 <h2>Privacy contact and grievances</h2>
 <p>For any question, request or complaint about privacy or this policy, contact the developer, KARE PREATHAM CHOWDARY (EbenByte), who handles privacy questions and grievances for SpendMap:</p>
 <ul>
